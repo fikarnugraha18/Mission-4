@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To Do List App</title>
+  <link rel="stylesheet" href="todolist.css" />
+</head>
+
+<body>
+  <div class="container">
+
+    <div class="toggle-mode">
+      <button id="toggleMode">Dark Mode</button>
+    </div>
+
+    <div class="profile">
+      <img src="https://i.pravatar.cc/100" alt="profile">
+      <div class="info">
+        <h3 id="displayName">Halo</h3>
+        <p id="displayRole">Belum ada Jabatan</p>
+        <p id="time"></p>
+      </div>
+    </div>
+
+    <div class="task-input">
+      <input type="text" id="nameInput" placeholder="Masukkan Nama Kamu">
+      <input type="text" id="roleInput" placeholder="Masukkan Jabatan Kamu">
+      <button onclick="updateProfile()">Simpan Profil</button>
+    </div>
+
+    <div class="priority-boxes">
+      <div class="priority-card normal">Normal<br><span id="normalCount">0</span></div>
+      <div class="priority-card medium">Medium<br><span id="mediumCount">0</span></div>
+      <div class="priority-card high">High<br><span id="highCount">0</span></div>
+      <div class="priority-card overdue">Overdue<br><span id="overdueCount">0</span></div>
+    </div>
+
+    <div class="todo-section">
+      <h2>To Do List</h2>
+      <textarea id="TaskTextArea" placeholder="Input Task"></textarea>
+      <input type="date" id="dueDate">
+      <select id="priority">
+        <option value="Normal">Normal</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+      </select>
+      <button class="add-btn" onclick="addTask()">Add Task</button>
+
+      <ul id="todoList"></ul>
+      <h3>Done</h3>
+      <ul id="doneList"></ul>
+
+      <button class="delete-all" onclick="deleteALL()">Delete All</button>
+    </div>
+  </div>
+  <script src="todolist.js"></script>
+</body>
+</html>
